@@ -1,0 +1,9 @@
+ipykernel
+numpy
+pandas
+langchain_community
+python-dotenv
+streamlit
+faiss-cpu
+beautifulsoup4
+langchain_core
