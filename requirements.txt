@@ -7,3 +7,8 @@ streamlit
 faiss-cpu
 beautifulsoup4
 langchain_core
+langchain_groq
+fastapi
+uvicorn
+langserve
+sse_starlette
